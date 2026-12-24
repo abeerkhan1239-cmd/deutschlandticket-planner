@@ -34,7 +34,7 @@ def buffer():
     ax.bar(r.buffer, r.missed * 100, color=[BAD if b == 10 else REG for b in r.buffer], width=.75)
     for b in (5, 10, 15, 20, 30):
         v = float(r[r.buffer == b].missed.iloc[0]) * 100
-        ax.annotate(f"{v:.0f}%", (b, v), xytext=(0, 4), textcoords="offset points", ha="center", fontweight="bold")
+        ax.annotate(f"{v:.0f}%", (b - .4, v), xytext=(0, 4), textcoords="offset points", ha="left", fontweight="bold")
     ax.set_xlabel("Planned minutes to change (5 needed to walk over, cancelled trains left out)")
     ax.yaxis.set_major_formatter("{x:.0f}%")
     save(fig, "buffer_before_ice.png")
