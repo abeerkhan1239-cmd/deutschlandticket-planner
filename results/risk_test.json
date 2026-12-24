@@ -1,0 +1,277 @@
+{
+ "connections": 63436,
+ "missed_share": 0.1393,
+ "models": {
+  "Buffer only": {
+   "brier": 0.11637,
+   "log_loss": 0.39388,
+   "auc": 0.6432
+  },
+  "+ train type and time of day": {
+   "brier": 0.11356,
+   "log_loss": 0.3835,
+   "auc": 0.6663
+  },
+  "+ station": {
+   "brier": 0.11132,
+   "log_loss": 0.37211,
+   "auc": 0.7049
+  },
+  "+ line": {
+   "brier": 0.11032,
+   "log_loss": 0.36835,
+   "auc": 0.7177
+  },
+  "Full model before calibration": {
+   "brier": 0.11049,
+   "log_loss": 0.36779,
+   "auc": 0.7177
+  },
+  "Full model without the closure rule": {
+   "brier": 0.11535,
+   "log_loss": 0.38133,
+   "auc": 0.7168
+  },
+  "Always the average": {
+   "brier": 0.1199
+  }
+ },
+ "calibration": [
+  {
+   "predicted": 0.031,
+   "actual": 0.0507,
+   "n": 16587
+  },
+  {
+   "predicted": 0.0734,
+   "actual": 0.0869,
+   "n": 16564
+  },
+  {
+   "predicted": 0.1232,
+   "actual": 0.1282,
+   "n": 9304
+  },
+  {
+   "predicted": 0.1738,
+   "actual": 0.1686,
+   "n": 6548
+  },
+  {
+   "predicted": 0.2458,
+   "actual": 0.2285,
+   "n": 7327
+  },
+  {
+   "predicted": 0.347,
+   "actual": 0.2988,
+   "n": 3634
+  },
+  {
+   "predicted": 0.442,
+   "actual": 0.3801,
+   "n": 1810
+  },
+  {
+   "predicted": 0.5478,
+   "actual": 0.4963,
+   "n": 1201
+  },
+  {
+   "predicted": 0.6654,
+   "actual": 0.4664,
+   "n": 461
+  }
+ ],
+ "by_pair": {
+  "ICE/IC to ICE/IC": {
+   "predicted": 0.2318,
+   "actual": 0.2178,
+   "n": 1639
+  },
+  "ICE/IC to Regional": {
+   "predicted": 0.2682,
+   "actual": 0.266,
+   "n": 3342
+  },
+  "ICE/IC to S-Bahn": {
+   "predicted": 0.2719,
+   "actual": 0.2525,
+   "n": 1010
+  },
+  "Regional to ICE/IC": {
+   "predicted": 0.1423,
+   "actual": 0.1565,
+   "n": 3394
+  },
+  "Regional to Regional": {
+   "predicted": 0.1206,
+   "actual": 0.1188,
+   "n": 30043
+  },
+  "Regional to S-Bahn": {
+   "predicted": 0.1578,
+   "actual": 0.1546,
+   "n": 10183
+  },
+  "S-Bahn to ICE/IC": {
+   "predicted": 0.0877,
+   "actual": 0.1118,
+   "n": 2281
+  },
+  "S-Bahn to Regional": {
+   "predicted": 0.1192,
+   "actual": 0.1219,
+   "n": 11544
+  }
+ },
+ "by_buffer": [
+  {
+   "buffer": "3-5",
+   "arriving": "long",
+   "predicted": 0.5359,
+   "actual": 0.4583,
+   "n": 408
+  },
+  {
+   "buffer": "3-5",
+   "arriving": "regional",
+   "predicted": 0.3653,
+   "actual": 0.3418,
+   "n": 2487
+  },
+  {
+   "buffer": "3-5",
+   "arriving": "sbahn",
+   "predicted": 0.3928,
+   "actual": 0.3735,
+   "n": 937
+  },
+  {
+   "buffer": "6-8",
+   "arriving": "long",
+   "predicted": 0.4748,
+   "actual": 0.5106,
+   "n": 331
+  },
+  {
+   "buffer": "6-8",
+   "arriving": "regional",
+   "predicted": 0.2516,
+   "actual": 0.2182,
+   "n": 3016
+  },
+  {
+   "buffer": "6-8",
+   "arriving": "sbahn",
+   "predicted": 0.2121,
+   "actual": 0.2138,
+   "n": 945
+  },
+  {
+   "buffer": "9-12",
+   "arriving": "long",
+   "predicted": 0.3633,
+   "actual": 0.3291,
+   "n": 708
+  },
+  {
+   "buffer": "9-12",
+   "arriving": "regional",
+   "predicted": 0.1759,
+   "actual": 0.1745,
+   "n": 4349
+  },
+  {
+   "buffer": "9-12",
+   "arriving": "sbahn",
+   "predicted": 0.1467,
+   "actual": 0.1524,
+   "n": 1516
+  },
+  {
+   "buffer": "13-16",
+   "arriving": "long",
+   "predicted": 0.3208,
+   "actual": 0.2914,
+   "n": 525
+  },
+  {
+   "buffer": "13-16",
+   "arriving": "regional",
+   "predicted": 0.1464,
+   "actual": 0.1424,
+   "n": 3835
+  },
+  {
+   "buffer": "13-16",
+   "arriving": "sbahn",
+   "predicted": 0.1059,
+   "actual": 0.1163,
+   "n": 1015
+  },
+  {
+   "buffer": "17-20",
+   "arriving": "long",
+   "predicted": 0.2657,
+   "actual": 0.2843,
+   "n": 591
+  },
+  {
+   "buffer": "17-20",
+   "arriving": "regional",
+   "predicted": 0.1257,
+   "actual": 0.1338,
+   "n": 3908
+  },
+  {
+   "buffer": "17-20",
+   "arriving": "sbahn",
+   "predicted": 0.0873,
+   "actual": 0.0774,
+   "n": 1227
+  },
+  {
+   "buffer": "21-30",
+   "arriving": "long",
+   "predicted": 0.2097,
+   "actual": 0.1966,
+   "n": 1465
+  },
+  {
+   "buffer": "21-30",
+   "arriving": "regional",
+   "predicted": 0.092,
+   "actual": 0.098,
+   "n": 10206
+  },
+  {
+   "buffer": "21-30",
+   "arriving": "sbahn",
+   "predicted": 0.0761,
+   "actual": 0.0828,
+   "n": 3262
+  },
+  {
+   "buffer": "31-45",
+   "arriving": "long",
+   "predicted": 0.1453,
+   "actual": 0.1544,
+   "n": 1963
+  },
+  {
+   "buffer": "31-45",
+   "arriving": "regional",
+   "predicted": 0.0815,
+   "actual": 0.0846,
+   "n": 15819
+  },
+  {
+   "buffer": "31-45",
+   "arriving": "sbahn",
+   "predicted": 0.0655,
+   "actual": 0.0804,
+   "n": 4923
+  }
+ ]
+}

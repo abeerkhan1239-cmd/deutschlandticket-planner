@@ -1,0 +1,71 @@
+{
+ "shrinkage": [
+  {
+   "delay": 50,
+   "cancel": 50,
+   "brier": 0.10273,
+   "log_loss": 0.34322,
+   "auc": 0.7679
+  },
+  {
+   "delay": 50,
+   "cancel": 200,
+   "brier": 0.10276,
+   "log_loss": 0.34342,
+   "auc": 0.7674
+  },
+  {
+   "delay": 50,
+   "cancel": 2000,
+   "brier": 0.10324,
+   "log_loss": 0.34564,
+   "auc": 0.7626
+  },
+  {
+   "delay": 200,
+   "cancel": 50,
+   "brier": 0.10283,
+   "log_loss": 0.34361,
+   "auc": 0.7672
+  },
+  {
+   "delay": 200,
+   "cancel": 200,
+   "brier": 0.10288,
+   "log_loss": 0.34384,
+   "auc": 0.7667
+  },
+  {
+   "delay": 200,
+   "cancel": 2000,
+   "brier": 0.10338,
+   "log_loss": 0.34614,
+   "auc": 0.7618
+  },
+  {
+   "delay": 2000,
+   "cancel": 50,
+   "brier": 0.104,
+   "log_loss": 0.34703,
+   "auc": 0.7604
+  },
+  {
+   "delay": 2000,
+   "cancel": 200,
+   "brier": 0.10407,
+   "log_loss": 0.34734,
+   "auc": 0.7599
+  },
+  {
+   "delay": 2000,
+   "cancel": 2000,
+   "brier": 0.1047,
+   "log_loss": 0.35003,
+   "auc": 0.7544
+  }
+ ],
+ "calibration": {
+  "a": -0.026899931054160078,
+  "b": 1.0603590864326797
+ }
+}

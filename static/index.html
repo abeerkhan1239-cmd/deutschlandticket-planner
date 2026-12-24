@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deutschlandticket journey planner</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <h1 data-t="title"></h1>
+  <nav><button id="metricsBtn" class="link" data-t="metrics"></button><button id="lang" class="link"></button></nav>
+</header>
+<main>
+  <form id="form" autocomplete="off">
+    <div class="trip">
+      <label class="stop"><span data-t="from"></span><input id="origin" role="combobox" aria-expanded="false" aria-controls="originList" required><ul id="originList" role="listbox" hidden></ul></label>
+      <button type="button" id="swap" data-ta="swap">⇄</button>
+      <label class="stop"><span data-t="to"></span><input id="target" role="combobox" aria-expanded="false" aria-controls="targetList" required><ul id="targetList" role="listbox" hidden></ul></label>
+      <label><span data-t="date"></span><input id="date" type="date" required></label>
+      <label><span data-t="after"></span><input id="time" type="time" value="08:00" required></label>
+      <label><span data-t="within"></span><select id="window"><option value="60">1 h</option><option value="120" selected>2 h</option><option value="240">4 h</option></select></label>
+      <button class="go" data-t="search"></button>
+    </div>
+    <fieldset class="prefs">
+      <legend data-t="prefs"></legend>
+      <label class="slide"><span><span data-t="hour"></span> <b id="hourOut"></b></span><input id="hour" type="range" min="0" max="40" value="12"></label>
+      <label><span data-t="ticket"></span><select id="ticket"><option value="saver" data-t="t_saver"></option><option value="early" data-t="t_early"></option><option value="flex" data-t="t_flex"></option></select></label>
+      <label><span>BahnCard</span><select id="card"><option value="none" data-t="none"></option><option value="bc25">BahnCard 25</option><option value="bc50">BahnCard 50</option></select></label>
+      <label><span data-t="maxchanges"></span><select id="changes"><option>1</option><option>2</option><option>3</option><option>4</option><option selected value="6" data-t="any"></option></select></label>
+      <label><span data-t="maxprice"></span><input id="maxprice" type="number" min="0" step="1" inputmode="decimal" placeholder="€"></label>
+    </fieldset>
+  </form>
+  <section id="answer" aria-live="polite"></section>
+  <div class="cols">
+    <section id="results"></section>
+    <aside><svg id="map" viewBox="0 0 400 540" role="img"></svg><p id="legend"></p></aside>
+  </div>
+  <p id="notes" data-t="notes"></p>
+</main>
+<dialog id="metrics"><h2 data-t="metrics"></h2><div id="metricsBody"></div><form method="dialog"><button data-t="close"></button></form></dialog>
+<script src="/static/app.js"></script>
+</body>
+</html>

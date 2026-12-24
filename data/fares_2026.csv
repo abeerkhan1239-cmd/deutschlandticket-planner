@@ -1,0 +1,37 @@
+from,to,median,lowest
+Rostock Hbf,Ulm Hbf,109.99,57.99
+Braunschweig Hbf,Ulm Hbf,69.99,19.99
+München Hbf,Berlin Hbf,79.99,19.99
+Berlin Hbf,München Hbf,78.99,19.99
+Kiel Hbf,Ulm Hbf,102.99,29.99
+Berlin Hbf,Rostock Hbf,30.00,24.99
+Rostock Hbf,Stuttgart Hbf,95.49,19.99
+München Hbf,Frankfurt(Main)Hbf,45.99,6.99
+Rostock Hbf,Berlin Hbf,28.99,14.99
+Berlin Hbf,Köln Hbf,69.99,19.99
+Hamburg Hbf,München Hbf,89.99,19.99
+Köln Hbf,Berlin Hbf,68.99,19.99
+Rostock Hbf,Augsburg Hbf,90.99,29.99
+Augsburg Hbf,Rostock Hbf,89.99,19.99
+Hamburg Hbf,Köln Hbf,49.99,19.99
+Ulm Hbf,Braunschweig Hbf,55.99,19.99
+Berlin Hbf,Frankfurt(Main)Hbf,53.99,10.99
+Kassel-Wilhelmshöhe,Mannheim Hbf,24.99,14.99
+München Hbf,Hamburg Hbf,69.99,19.99
+Frankfurt(Main)Hbf,Köln Hbf,16.99,6.99
+Hamburg Hbf,Berlin Hbf,27.99,14.99
+Düsseldorf Hbf,Bielefeld Hbf,17.99,9.99
+Köln Hbf,Hamburg Hbf,35.99,6.99
+Frankfurt(Main)Hbf,Stuttgart Hbf,14.99,6.99
+Köln Hbf,Frankfurt(Main)Hbf,14.99,6.99
+Stuttgart Hbf,Frankfurt(Main)Hbf,14.99,6.99
+Ulm Hbf,Rostock Hbf,59.49,19.99
+Stuttgart Hbf,Rostock Hbf,55.99,19.99
+Bielefeld Hbf,Düsseldorf Hbf,14.99,9.99
+Mannheim Hbf,Kassel-Wilhelmshöhe,17.99,14.99
+Ulm Hbf,Kiel Hbf,52.99,19.99
+Berlin Hbf,Hamburg Hbf,19.99,6.99
+München Hbf,Stuttgart Hbf,14.99,6.99
+Stuttgart Hbf,München Hbf,14.99,6.99
+Frankfurt(Main)Hbf,Berlin Hbf,29.99,17.99
+Frankfurt(Main)Hbf,München Hbf,19.99,6.99
